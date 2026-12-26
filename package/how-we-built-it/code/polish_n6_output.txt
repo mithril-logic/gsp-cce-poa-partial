@@ -1,0 +1,4 @@
+n=6 (6 profiles) ALL 720 perms checked in 3.03s:
+  PASS=True | exact ratio=323753000000/245951793031 (1.3163270575) | worst_gain=0 | info=(0, Fraction(1, 5000), (0, 1, 2, 3, 4, 5))
+n=6 (ultra-clean e=1/1000, r=100) ALL 720 perms checked in 2.93s:
+  PASS=False | exact ratio=1081780000/822575217 (1.3151137764) | worst_gain=140232073/200000000000 | info=(1, Fraction(513, 1000), (0, 1, 2, 3, 4, 5))

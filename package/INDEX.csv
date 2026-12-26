@@ -1,0 +1,2 @@
+target_id,cell,value,table_value,table_fetched_utc,file,sha256
+gsp-pure-nash-poa-conjecture,full-information GSP CCE PoA lower bound under pointwise no-overbidding (partial win p1),323753000000/245951793031,1.259134,2026-12-25T03:21:49Z,object/instance.json,57a1a7df597456007347437e438e6cdcda1121158fb8c656386aee9c0ae970ae

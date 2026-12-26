@@ -1,0 +1,5 @@
+INDEP CHECK: 885 exact pairwise-tie deviation checks + dense grid (den=200) + uniform random tie-breaking
+worst_gain (all pairwise tie rules) = 0
+worst_gain (uniform random tie rule) = 0
+OPT/E[SW] = 323753000000/245951793031 (1.3163270575) > 1.259134: True
+INDEP VERDICT: PASS

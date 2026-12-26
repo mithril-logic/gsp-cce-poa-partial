@@ -1,0 +1,11 @@
+CALIBRATION 2-slot pure NE: PASS | ratio = 5/4 (1.250000) | max_gain = 0
+CALIBRATION 3-slot pure NE: PASS | ratio = 83253881/66120000 (1.259133106) >= 1.259133 | max_gain = 0
+CALIBRATION negative control: PASS (rejected with max_gain = 1/4)
+INSTANCE: n=6, support_size=6, tie_free_support=True
+TIE RULES CHECKED: 720/720 (all permutations in S_6)
+MAX DEVIATION GAIN (must be <= 0): 0
+OPT = 323753/200000 (1.6187650000)
+E[SW] = 245951793031/200000000000 (1.2297589652)
+OPT/E[SW] = 323753000000/245951793031 (1.3163270575)
+EXCEEDS 1.259134: True (margin = +0.0571930575)
+VERDICT: PASS
